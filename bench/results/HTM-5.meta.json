@@ -1,14 +1,14 @@
 {
   "model": "HTM-5",
   "params_used": {
-    "s": 66.0,
-    "q": 0.15,
-    "clause_weight_update_ratio": 0.63,
+    "s": 13.34,
+    "q": 0.595,
+    "clause_weight_update_ratio": 0.276,
     "literal_budget": 285,
     "or_alternatives": 40,
     "n_concepts": 5,
     "n_clauses": 5,
-    "T": 61000
+    "T": 38338254
   },
   "config": {
     "n_repeats": 10,
