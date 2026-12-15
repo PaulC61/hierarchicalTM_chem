@@ -1,0 +1,26 @@
+{
+  "model": "HTM-10",
+  "params_used": {
+    "s": 66.0,
+    "q": 0.15,
+    "clause_weight_update_ratio": 0.63,
+    "literal_budget": 285,
+    "or_alternatives": 40,
+    "n_concepts": 5,
+    "n_clauses": 10,
+    "T": 122000
+  },
+  "config": {
+    "n_repeats": 10,
+    "n_epochs": 200,
+    "test_size": 0.2,
+    "split_seed": 0,
+    "fp_size": 1024,
+    "fp_radius": 2,
+    "schemes": [
+      "random",
+      "scaffold"
+    ]
+  },
+  "rows": 16000
+}

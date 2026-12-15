@@ -1,0 +1,15 @@
+{
+  "model": "HTM-5-or80",
+  "params_used": {
+    "n_clauses": 5,
+    "T": 61000,
+    "s": 66.0,
+    "q": 0.15,
+    "clause_weight_update_ratio": 0.63,
+    "literal_budget": 285,
+    "or_alternatives": 80,
+    "n_concepts": 5
+  },
+  "rows": 16000,
+  "note": "ablation only: k=80 sweep point, not part of the main figures"
+}

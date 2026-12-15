@@ -1,0 +1,22 @@
+{
+  "model": "RF",
+  "params_used": {
+    "n_estimators": 100,
+    "max_depth": 53,
+    "ccp_alpha": 0.002846
+  },
+  "config": {
+    "n_repeats": 10,
+    "n_epochs": 200,
+    "test_size": 0.2,
+    "split_seed": 0,
+    "fp_size": 1024,
+    "fp_radius": 2,
+    "schemes": [
+      "random",
+      "scaffold"
+    ]
+  },
+  "rows": 80,
+  "note": "config migrated to shared-only keys; or_alternatives is an HTM-only parameter and does not affect this model"
+}

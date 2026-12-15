@@ -1,0 +1,23 @@
+{
+  "model": "TM-800",
+  "params_used": {
+    "n_clauses": 800,
+    "T": 4500,
+    "s": 5.2,
+    "weighted_clauses": true
+  },
+  "config": {
+    "n_repeats": 10,
+    "n_epochs": 200,
+    "test_size": 0.2,
+    "split_seed": 0,
+    "fp_size": 1024,
+    "fp_radius": 2,
+    "schemes": [
+      "random",
+      "scaffold"
+    ]
+  },
+  "rows": 16000,
+  "note": "produced by 4-way split sharding across GPUs; each split is independent and seeded by rep, so this equals a sequential run | config migrated to shared-only keys; or_alternatives is an HTM-only parameter and does not affect this model"
+}
