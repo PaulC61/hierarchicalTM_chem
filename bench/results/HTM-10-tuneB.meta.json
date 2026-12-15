@@ -1,0 +1,15 @@
+{
+  "model": "HTM-10-tuneB",
+  "params_used": {
+    "n_clauses": 10,
+    "T": 6210,
+    "s": 99.72,
+    "q": 0.908,
+    "clause_weight_update_ratio": 0.536,
+    "literal_budget": 285,
+    "or_alternatives": 40,
+    "n_concepts": 5
+  },
+  "rows": 16000,
+  "note": "ablation only: balanced Pareto point from the k=40 re-tune, not in the main figures"
+}
