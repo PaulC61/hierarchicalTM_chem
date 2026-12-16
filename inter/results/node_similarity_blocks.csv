@@ -1,0 +1,5 @@
+,ECFP bits (structural),molecules (functional)
+"same clause, different concept",0.5117197882873254,0.31525801573177015
+"same concept slot, different clause",0.5219454107273009,0.31320685048951635
+"different clause and concept, same polarity",0.5078945815718923,0.30872837418572474
+opposite polarity,0.30863013967027936,0.10925383893326628

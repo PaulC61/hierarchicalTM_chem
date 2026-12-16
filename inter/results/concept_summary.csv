@@ -1,0 +1,6 @@
+measure,value
+mean Jaccard of selected ECFP bits (structural),0.4934680567343107
+mean Jaccard of selective molecule sets (functional),0.3184968197903446
+mean across-concept SD of descriptor z (spread),0.081516925219061
+mean across-concept SD of pharmacophore log2 enrichment,0.16181460195296743
+"fraction of (mol, clause, concept) with activation > 0",0.90784036229833
