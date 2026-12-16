@@ -42,6 +42,8 @@ rdkit = ">=2026.3.6,<2027"
 pytest = ">=8.0.0"
 kennard-stone = ">=3.0.1,<4"
 optuna = ">=5.0.0,<6"
+tqdm = ">=4.70.1,<5"
+plotly = ">=7.1.0,<8"
 
 [pypi-dependencies]
 matplotlib = "*"
